@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="397b3e35-d30a-49cf-bb76-e46e6f63d7d9" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index2.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/index.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000430942882" />
+      <entry key="S2" value="1.0256536783634471" />
+      <entry key="S5" value="1.2487180332107053" />
+      <entry key="S10" value="1.670709105785239" />
+      <entry key="S30" value="3.1393245706543214" />
+      <entry key="S60" value="4.592354142784105" />
+      <entry key="M2" value="6.5403483908165585" />
+      <entry key="M5" value="10.633870808463595" />
+      <entry key="M10" value="17.18283727008445" />
+      <entry key="M15" value="23.130806664035397" />
+      <entry key="M30" value="35.79086699524442" />
+      <entry key="H1" value="47.89489906125279" />
+      <entry key="H2" value="56.627228901076045" />
+      <entry key="H4" value="61.93114850741621" />
+      <entry key="D1" value="66.93021105838747" />
+      <entry key="W1" value="67.84567146716307" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="3.8774202518322976E-96" />
+      <entry key="S2" value="1.4032521573557622E-24" />
+      <entry key="S5" value="2.876433164861802E-10" />
+      <entry key="S10" value="1.696021345164975E-5" />
+      <entry key="S30" value="0.026640608837314273" />
+      <entry key="S60" value="0.22024264630004303" />
+      <entry key="M2" value="1.0818857574280831" />
+      <entry key="M5" value="6.272449048170591" />
+      <entry key="M10" value="16.066366710188472" />
+      <entry key="M15" value="23.774854136794858" />
+      <entry key="M30" value="37.618888722054216" />
+      <entry key="H1" value="49.043360966130656" />
+      <entry key="H2" value="56.644052243886236" />
+      <entry key="H4" value="61.072867441250395" />
+      <entry key="D1" value="65.14129655413836" />
+      <entry key="W1" value="65.8763684832406" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8950250709279725" />
+      <entry key="MS500" value="0.9780638926060655" />
+      <entry key="S2" value="1.0199465774596626" />
+      <entry key="S5" value="1.2457962777964844" />
+      <entry key="S10" value="1.668555263809464" />
+      <entry key="S30" value="3.160910824749816" />
+      <entry key="S60" value="4.794345428315968" />
+      <entry key="M2" value="7.586000849376353" />
+      <entry key="M5" value="16.855769410714743" />
+      <entry key="M10" value="33.19439936228678" />
+      <entry key="M15" value="46.852434912382904" />
+      <entry key="M30" value="73.3668454249265" />
+      <entry key="H1" value="96.9096334063584" />
+      <entry key="H2" value="113.25450692680731" />
+      <entry key="H4" value="122.99490135645068" />
+      <entry key="D1" value="132.0698761842648" />
+      <entry key="W1" value="133.72180397737648" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NsVm1XsEXFZL267h8SD2k8D51b" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.index.ts.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.index2.ts.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Program Files\\JetBrains\\WebStorm 2026.3.0.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Node.js.index2.ts">
+    <configuration name="index2.ts" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/index2.ts" working-dir="$PROJECT_DIR$">
+      <method v="2" />
+    </configuration>
+    <configuration name="index.ts" type="NodeJSConfigurationType" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/src/index.ts" working-dir="$PROJECT_DIR$/src">
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Node.js.index2.ts" />
+        <item itemvalue="Node.js.index.ts" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="397b3e35-d30a-49cf-bb76-e46e6f63d7d9" name="Changes" comment="" />
+      <created>1798035916897</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798035916897</updated>
+      <workItem from="1798035917970" duration="1523000" />
+      <workItem from="1798037518180" duration="4343000" />
+      <workItem from="1798212456583" duration="1184000" />
+      <workItem from="1798471353673" duration="3000000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
